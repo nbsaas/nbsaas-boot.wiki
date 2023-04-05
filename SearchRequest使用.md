@@ -1,4 +1,5 @@
-`@Data
+`
+@Data
 public class TopicSearchRequest extends TenantPageRequest {
 
     //用户
@@ -18,4 +19,6 @@ public class TopicSearchRequest extends TenantPageRequest {
     @Search(name = "topicCatalog.id", operator = Filter.Operator.eq)
     private Integer topicCatalog;
 
-}`
+}
+
+`
