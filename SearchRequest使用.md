@@ -1,3 +1,5 @@
+
+
 `
 @Data
 public class TopicSearchRequest extends TenantPageRequest {
